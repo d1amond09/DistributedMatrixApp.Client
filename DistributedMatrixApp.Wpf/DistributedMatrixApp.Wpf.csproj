@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="DistributedMatrixApp.Common">
+      <HintPath>..\..\DistributedMatrixApp.Server\DistributedMatrixApp.Common\bin\Debug\net9.0\DistributedMatrixApp.Common.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
